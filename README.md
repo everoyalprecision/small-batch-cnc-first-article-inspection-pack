@@ -52,6 +52,7 @@ Publication is intended to let other engineers reuse and adapt the working docum
 
 ## Related engineering resources
 - **Free Browser Calculators:** [ISO 2768 Tolerance Calculator](https://everoyalprecision.com/tools/iso-2768-tolerance-calculator/) · [GD&T True Position Fit Calculator](https://everoyalprecision.com/tools/gdt-true-position-fit-calculator/) · [CNC Thread Insert Calculator](https://everoyalprecision.com/tools/cnc-thread-insert-calculator/)
+- **Additional Calculators:** [CNC Surface Roughness (Ra / Rz / N-Grade) Converter](https://everoyalprecision.com/tools/surface-roughness-ra-rz-converter/) · [CNC Metal Weight & Bar Stock Estimator](https://everoyalprecision.com/tools/cnc-metal-weight-bar-stock-estimator/)
 - **34-Page RTD Handbook:** [Everoyal Robotics and CNC Engineering Handbook](https://everoyal-engineering-handbook.readthedocs.io/en/latest/)
 - **NDA DFM Review:** [Send STEP and drawings for a free DFM risk check under NDA](https://everoyalprecision.com/contact/)
 - Publisher: Suzhou Everoyal Precision Co., Ltd. · https://everoyalprecision.com/
